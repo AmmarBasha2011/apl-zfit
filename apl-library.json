@@ -1,20 +1,20 @@
 {
-  "name": "zfit",
-  "package": "zfit",
-  "version": "1.0.0",
-  "title": "مكتبة zfit — مكتبة zfit للغة APL للغة APL",
-  "description": "مكتبة zfit للغة APL. كلمات عربية للغة APL تلف حزمة zfit.",
-  "entry": "zfit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "zfit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "zfit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-zfit"
+ "name": "zfit",
+ "package": "zfit",
+ "version": "1.0.0",
+ "title": "مكتبة zfit للغة APL",
+ "description": "مكتبة zfit للغة APL. كلمات عربية للغة APL تلف حزمة zfit.",
+ "entry": "zfit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "zfit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "zfit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-zfit"
 }
