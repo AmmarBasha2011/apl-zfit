@@ -3,7 +3,7 @@
  "package": "zfit",
  "version": "1.0.0",
  "title": "مكتبة zfit للغة APL",
- "description": "مكتبة zfit للغة APL. كلمات عربية للغة APL تلف حزمة zfit.",
+ "description": "توفيق نماذج إحصائية لفيزياء الطاقة العالية بأسماء عربية: الأصناف والقيود.",
  "entry": "zfit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
